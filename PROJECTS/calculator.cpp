@@ -17,3 +17,13 @@ int main()
 
     return 0;
 }
+void addition()
+{
+    int a = 10;
+    int b = 5;
+
+    cout << "Addition = "
+         << a + b
+         << endl;
+
+}
